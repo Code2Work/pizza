@@ -103,12 +103,8 @@ Zamanı verimli kullanman için aşağıdaki sırayla geliştirme yapmanı tavsi
 - [ ] Pizza boyutunun seçilebileceği bir radio button
 - [ ] Notlar için ek bir textarea
 - [ ] "Sipariş Ver" butonuna tıklandığında, sanki bir sunucuya veri gönderip, yanıt almış gibi davranmalı. Formda eksik bilgi veya hata varsa form disabled olmalı. (hem html hem submit fonksiyonundan gönderim engellenmeli)
-- [ ] Submit edince, Axios ile API request sonrası gelen yanıtı console'a yazdırmalısın. [https://reqres.in/api/pizza](https://reqres.in/api/pizza) ücretsiz bir mock api servisine, `axios` ile POST ile kendi datanızı attığınızda, size sanki veritabanına kaydedilmiş gibi id ve tarih ekleyip aynı veriyi geri döner. (SONRASINDA GET ATMIYORUZ)
-- https://reqres.in/api/pizza adresine POST isteği gönderirken, request header'da kendi `x-api-key` anahtarını göndermen gerekiyor. Eskiden herkesin kullandığı ortak `reqres-free-v1` anahtarı artık çalışmıyor (`401 API key invalid or revoked` hatası verir). Kendi ücretsiz anahtarını şöyle alabilirsin:
-  1. [app.reqres.in](https://app.reqres.in/) adresine git, **Start free** ile ücretsiz hesap aç (Google ile ya da e-posta + şifre; kredi kartı istemez).
-  2. Panelde projeni oluştur ve projenin anahtarlarından **public** olanı (`pub_` ile başlar) kopyala. Kodun tarayıcıda çalıştığı ve GitHub'a gittiği için bu anahtar uygundur; `pro_` ile başlayan yönetim anahtarını kodda kullanma.
-  3. Axios isteğinde header'a ekle: `headers: { "x-api-key": "pub_..." }`. [Axios dokümantasyonunda](https://axios-http.com/docs/post_example) bir POST örneği bulabilirsin.
-  - Ücretsiz anahtar günde 250 istek hakkı verir; proje için fazlasıyla yeterli.
+- [ ] Submit edince, Axios ile API request sonrası gelen yanıtı console'a yazdırmalısın. [https://jsonplaceholder.typicode.com/posts](https://jsonplaceholder.typicode.com/posts) ücretsiz bir mock api servisidir; `axios` ile POST ile kendi datanı attığında, sana sanki veritabanına kaydedilmiş gibi bir `id` ekleyip aynı veriyi geri döner. (SONRASINDA GET ATMIYORUZ)
+- Bu servis için API anahtarı ya da üyelik gerekmez; özel bir header eklemene gerek yok. [Axios dokümantasyonunda](https://axios-http.com/docs/post_example) bir POST örneği bulabilirsin.
 - [ ] Gelen response'u, sipariş özeti olarak console'a yazdırmalısın.
 
 Not - Form'un payloadu, veri **örnek olarak** şu şekilde olabilir. **Bu yapıyı değiştirebilirsin.**
@@ -291,7 +287,7 @@ Zamanı verimli kullanmak için aşağıdaki sırayla geliştirme yapmanı tavsi
   - Form verisi işleme, event handling ve state yönetimi konularında derin bir anlayış sergiler; temiz bir kode ve ve kullanıcı deneyimini optimize eder.
   - Hata yönetimi ve kullanıcıya geribildirim mekanizmalarında eksiksiz ilerler, uygulamanın sağlamlığını ve erişilebilirliğini artırır.
 
-## 7. Pizza siparişi verilince, https://reqres.in/api/pizza adresine POST atarak, Axios request simülasyonu kurgulayabilir. (5%)
+## 7. Pizza siparişi verilince, https://jsonplaceholder.typicode.com/posts adresine POST atarak, Axios request simülasyonu kurgulayabilir. (5%)
 
 - **1 Gereksinimlerin Altında:**
 
@@ -302,7 +298,7 @@ Zamanı verimli kullanmak için aşağıdaki sırayla geliştirme yapmanı tavsi
 
 - **2 Gereklilikleri Karşılıyor:**
 
-  - Axios ile `reqres.in` adresine, kendi `x-api-key` anahtarıyla doğru endpoint'e POST request gönderimi yapabilir.
+  - Axios ile `jsonplaceholder.typicode.com/posts` adresine POST request gönderimi yapabilir.
   - Sipariş verilerini (örneğin, pizza türü, adet) uygun payload yapısı ile gönderir.
   - Başarılı ve hatalı yanıtları işleyebilir; basit hata yönetimi ve kullanıcı geribildirimleri sağlar.
   - .then .catch veya promise tabanlı yaklaşımları kullanarak asenkron veri akışını yönetebilir.
