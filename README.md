@@ -4,12 +4,14 @@
 
 Bu proje, geçmiş sprint boyunca öğrendiğin kavramları ve teknikleri uygulamana ve bunları somut bir projede kullanmanı sağlayacak. Bu sprintte **tek sayfa uygulamalarını** (SPA) keşfettin. Sprint boyunca, **routing, formlar, ve cypress testlerini** öğrendin. Projen, bu sprint boyunca işlenen materyali kullanarak bağımsız çalışma yapabilme yeteneğinin bir göstergesi olacak. Bu projeyi de ödevlerdeki gibi tek başına yapacaksın.
 
-**S8 içinde de Code2Work eğitmenlerine, adeta bir teknik mülakattaymış gibi, bu projeyi sunmanı istiyoruz.**
+**Proje bitince GitHub repo linkini mentörüne gönder; kodunu inceleyip dökümanın sonundaki kriterlere göre değerlendireceğiz.**
 
-- Bu sunumda, _1 dk_ içerisinde, CSS'e aktardığın arayüz; _3dk_ içinde geliştirdiğin React veri akışını anlatacaksın. İlk önce arayüzde nasıl bir kullanıcı deneyimi sunduğunu kısaca özetleyip, sonra altta kodların nasıl çalıştığını, nasıl bir veri akışı kurduğunu, açık bir şekilde ifade edebilmelisin.
-
-> Kısaca: 4 dk içinde, önce arayüzü anlatıp, sonra kodun nasıl
-> çalıştığını ifade edebilmelisin. Zaman kullanımı ve sunum tekniğin de değerlendirme kriterlerinde yer alıyor. Öncesinde, kendini videoya çekerek, sunum pratiği yapabilirsin.
+- Göndermeden önce şunları kontrol et:
+  - Repo **public** olsun ve son halini push'lamış ol.
+  - `npm install` ve `npm run dev` ile proje hatasız açılsın.
+  - Sipariş formu doldurulup gönderilebilsin; isteğin cevabı console'da görünsün.
+  - Kendi repondaki `README.md`'nin en üstüne, aşağıdaki **10. kriterdeki açık uçlu soruya** kısa cevabını yaz.
+- Kodunu okuyan biri ne yaptığını kolayca anlayabilmeli: anlamlı değişken/component isimleri, düzenli dosya yapısı ve küçük, açıklayıcı commit'ler değerlendirmede fark yaratır.
 
 ## Önemli Notlar
 
@@ -19,7 +21,7 @@ Bu proje, geçmiş sprint boyunca öğrendiğin kavramları ve teknikleri uygula
 - Metinler ve form alanı başlıklarını kendi istediğin gibi güncelleyebilirsin. Yine de, **renkler ve yerleşimde kesinlikle değişiklik istemiyoruz.**
 - (İT2) Sayfalar arası veri taşırken, (sipariş formundan, sonuş sayfasına), router veya başka bir global state management aracı kullanmadan, sadece [Prop & State-Lifting](https://react.dev/learn/sharing-state-between-components) tekniğiyle projeni geliştirmeni bekliyoruz.
 
-Not\* Bu dökümanın en sonunda da, sunumda seni değerlendireceğimiz başlıkları bulacaksın.
+Not\* Bu dökümanın en sonunda da, projeni değerlendireceğimiz başlıkları bulacaksın.
 
 ## Talimatlar
 
@@ -356,12 +358,14 @@ Zamanı verimli kullanmak için aşağıdaki sırayla geliştirme yapmanı tavsi
 
 ## 10. Açık uçlu soru: ... için, müşteri sayfaya yeni bir öğe eklememizi ister. (5%)
 
+Bu soruya cevabını kendi repondaki `README.md`'ye yaz.
+
 #### a) Bu yeni öğeyi eklemek için hangi tip form öğesi kullanılmalıdır?
 
 #### b) Bu yeni öğenin eklenmesi için adımlar nasıl olmalıdır?
 
 - **1 Gereksinimlerin Altında:**
-  - Yanlış eleman seçimi ve/veya çok tereddütle, destek alarak düşünerek yanıt verebilmiştir.
+  - Yanlış eleman seçimi yapmıştır ve/veya adımları eksik ya da belirsiz anlatmıştır.
 - **2 Gereklilikleri Karşılıyor:**
 
   - Doğru form elemanlarından birinin seçmiştir. Veri yönetiminde doğru akışı ve adımları eksiksiz ifade edebilmiştir.
